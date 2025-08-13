@@ -1,0 +1,12 @@
+{
+  "name": "email-verification-function",
+  "version": "1.0.0",
+  "description": "Appwrite function for automatic email verification",
+  "main": "src/main.js",
+  "dependencies": {
+    "node-appwrite": "^11.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
